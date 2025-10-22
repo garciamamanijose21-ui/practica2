@@ -1,0 +1,152 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+.navbar {
+  background-color: #0d253f;
+  color: white;
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+.navbar .contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+}
+.logo img {
+  width: 130px;
+}
+.nav-enlaces a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-enlaces a:hover {
+  color: #00cc99;
+}
+.acciones button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+.btn-publicar {
+  background-color: #00cc99;
+  color: white;
+}
+.btn-login {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #fff;
+}
+.btn-login:hover {
+  background-color: white;
+  color: #0d253f;
+}
+main {
+  max-width: 900px;
+  margin: 130px auto 50px auto;
+  padding: 0 20px;
+}
+.encabezado-empleo {
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 40px 20px;
+  margin-bottom: 40px;
+}
+.encabezado-empleo h1 {
+  font-size: 2rem;
+  color: #0d253f;
+  margin-bottom: 10px;
+}
+.encabezado-empleo .empresa {
+  color: #00cc99;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.btn-aplicar {
+  background-color: #00cc99;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-aplicar:hover {
+  background-color: #009973;
+}
+section {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 30px 25px;
+  margin-bottom: 30px;
+}
+h2 {
+  color: #0d253f;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+p {
+  color: #555;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+ul li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+}
+ul li::before {
+  content: "•";
+  color: #00cc99;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+footer {
+  background-color: #0d253f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+@media (max-width: 768px) {
+  .encabezado-empleo h1 {
+    font-size: 1.6rem;
+  }
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+.nombre {
+  font-size: 0.95em;
+}

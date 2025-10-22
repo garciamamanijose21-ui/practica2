@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empleos - DevJobs</title>
+  <link rel="stylesheet" href="../DevJobs/styles/empleo.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="contenedor">
+      <div class="logo">
+        <a href="index.html"><img src="../DevJobs/logodev.jpg" alt="DevJobs Logo"></a>
+        DEVJOBS
+      </div>
+      <nav class="nav-enlaces">
+        <a href="../DevJobs/index.html">Buscar</a>
+        <a href="#" class="activo">Empleos</a>
+        <a href="#">Empresas</a>
+        <a href="#">Salarios</a>
+      </nav>
+      <div class="acciones">
+        <button class="btn-publicar">Publicar un empleo</button>
+         <button class="login">
+          <img src="../DevJobs/josegarcia.jpg" alt="Foto de perfil" class="avatar">
+          <span class="nombre">GARCIA MAMANI JOSE</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Encuentra tu próximo trabajo</h1>
+      <p>Explora las mejores oportunidades para desarrolladores, diseñadores y expertos en tecnología.</p>
+    </section>
+    <section class="filtros">
+      <form>
+        <select name="tecnologia">
+          <option value="">Tecnología</option>
+          <option value="frontend">Frontend</option>
+          <option value="backend">Backend</option>
+          <option value="fullstack">Full Stack</option>
+          <option value="data">Data Science</option>
+        </select>
+        <select name="ubicacion">
+          <option value="">Ubicación</option>
+          <option value="la-paz">La Paz</option>
+          <option value="santa-cruz">Santa Cruz</option>
+          <option value="cochabamba">Cochabamba</option>
+        </select>
+        <select name="contrato">
+          <option value="">Tipo de contrato</option>
+          <option value="tiempo-completo">Tiempo completo</option>
+          <option value="medio-tiempo">Medio tiempo</option>
+          <option value="freelance">Freelance</option>
+        </select>
+        <select name="nivel">
+          <option value="">Nivel de experiencia</option>
+          <option value="junior">Junior</option>
+          <option value="semisenior">Semi Senior</option>
+          <option value="senior">Senior</option>
+        </select>
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+    <section class="resultados">
+      <div class="oferta">
+        <h3>Ingeniero de Software Senior</h3>
+        <p class="empresa">TechLabs • La Paz, Bolivia</p>
+        <p class="descripcion">Buscamos un ingeniero con experiencia.</p>
+        <button><a href="../DevJobs/detalle-empleo.html">Aplicar</a></button>
+      </div>
+      <div class="oferta">
+        <h3>Desarrollador senior</h3>
+        <p class="empresa">CodeWorks • Santa Cruz</p>
+        <p class="descripcion">Responsable del desarrollo de APIs y microservicios escalables.</p>
+        <button>Aplicar</button>
+      </div>
+      <div class="oferta">
+        <h3>Diseñador UX/UI</h3>
+        <p class="empresa">Creative Studio • Cochabamba</p>
+        <p class="descripcion">Encargado de crear experiencias digitales atractivas y funcionales.</p>
+        <button>Aplicar</button>
+      </div>
+      <div class="oferta">
+        <h3>Analista de Datos</h3>
+        <p class="empresa">DataCore • La Paz</p>
+        <p class="descripcion">Análisis de grandes volúmenes de datos para optimización de procesos.</p>
+        <button>Aplicar</button>
+      </div>
+    </section>
+    <section class="paginacion">
+      <a href="#">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 DevJobs. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
